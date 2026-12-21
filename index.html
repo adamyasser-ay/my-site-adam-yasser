@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>زمكان ٢٠٢٧ | دراسات الثالث الإعدادي</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;700;900&family=Tajawal:wght@400;700;900&family=Reem+Kufi:wght@500;700&family=Aref+Ruqaa:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="animations.css"></head>
+<body>
+<div id="bg"></div><div id="vig"></div><canvas id="pc"></canvas>
+<div id="intro"><div class="logo"><b>زمكان</b><span>٢٠٢٧ · دراسات الثالث الإعدادي</span></div></div>
+<div id="login" hidden><form id="lf" class="glass"><h2 data-i="login"></h2><input id="un" data-ip="un" autocomplete="username" required><input id="pw" type="password" data-ip="pw" autocomplete="current-password" required><label class="avl"><input type="file" id="av" accept="image/*" hidden><span id="avp">＋</span><small>صورة البروفايل</small></label><div id="lerr"></div><button class="go" data-i="enter"></button></form></div>
+<div id="tour" class="off"><video id="tvid" playsinline preload="auto"></video><div id="scenes"></div><div class="tour-ui"><div id="tprog"><i></i></div><button id="skip">✕</button></div></div>
+
+<header id="top"><div class="brand"><b>زمكان</b><small>٢٠٢٧ · الثالث الإعدادي</small></div>
+ <nav><a data-go="home" data-i="home"></a><a data-go="hist" data-i="hist"></a><a data-go="geo" data-i="geo"></a><a data-go="sumry" data-i="sumry"></a><a data-go="tline" data-i="tline"></a><a data-go="ginfo" data-i="ginfo"></a><a data-go="chars" data-i="chars"></a><a id="replay" data-i="tour"></a><a id="logout" data-i="logout"></a></nav><img id="me" hidden><button id="gear">⚙</button></header>
+
+<main id="home">
+ <section class="hero"><div class="htxt"><small id="hello"></small><h1>الدراسات الاجتماعية</h1><p>تاريخ .. جغرافيا .. زمان ومكان</p><span class="pill">الصف الثالث الإعدادي – ٢٠٢٧ – الترم الأول</span>
+  <div class="prog"><i id="pbar"></i></div><small id="ptxt"></small>
+  <div class="cta"><button class="go" data-go="hist" data-i="sh"></button><button class="go alt" data-go="geo" data-i="sg"></button></div></div>
+  <div class="hvis"><img id="heroCut" class="cut" onerror="this.style.display='none'"><div class="planet"><img id="earthImg" onerror="this.remove()"></div></div></section>
+ <section class="cards"><article class="card tilt" data-go="hist"><i class="num">٢ · ٤</i><h2 data-i="hist"></h2><p>مصر في عصر محمد علي وخلفائه • الحركة الوطنية في مواجهة الاحتلال</p></article>
+  <article class="card tilt" data-go="geo"><i class="num">١ · ٣</i><h2 data-i="geo"></h2><p>الملامح الطبيعية والحضارية • النظم البيئية في قارات العالم الجديد</p></article></section>
+ <section class="feats" id="feats"><button class="tile" data-go="sumry"></button><button class="tile" data-go="tline"></button><button class="tile" data-go="ginfo"></button><button class="tile" data-go="hist"></button><button class="tile" id="tset"></button></section>
+</main>
+<main id="hist" hidden></main><main id="geo" hidden></main><main id="lesson" hidden></main><main id="sumry" hidden></main><main id="tline" hidden></main><main id="ginfo" hidden></main><main id="chars" hidden></main>
+
+<aside id="settings" class="closed"><h3 data-i="set"></h3>
+ <label data-i="c1"></label><div class="sw" id="sw1"></div><label data-i="c2"></label><div class="sw" id="sw2"></div>
+ <label data-i="font"></label><select id="font"><option>Amiri</option><option>Cairo</option><option>Tajawal</option><option>Reem Kufi</option><option>Aref Ruqaa</option></select>
+ <label data-i="fsz"></label><div class="row"><button id="fm">A-</button><button id="fr">A</button><button id="fp">A+</button></div>
+ <label data-i="spd"></label><input type="range" id="spd" min=".4" max="2" step=".1">
+ <label data-i="rad"></label><input type="range" id="rad" min="0" max="34" step="2">
+ <label data-i="lh"></label><input type="range" id="lh" min="1.5" max="2.6" step=".1">
+ <label data-i="lang"></label><select id="lang"><option value="ar">العربية</option><option value="en">English</option></select>
+ <label class="chk"><input type="checkbox" id="night"><span data-i="night"></span></label><label class="chk"><input type="checkbox" id="snd"><span data-i="snd"></span></label><label class="chk"><input type="checkbox" id="focus"><span data-i="focus"></span></label>
+ <label class="chk"><input type="checkbox" id="part"><span data-i="part"></span></label><label class="chk"><input type="checkbox" id="bgfx"><span data-i="bgfx"></span></label><label class="chk"><input type="checkbox" id="hl"><span data-i="hl"></span></label>
+ <button id="save" class="go" data-i="save"></button></aside>
+
+<div id="welcome" hidden><img id="wimg"><h1 id="wname"></h1></div><div id="dim"></div><div id="ring"></div>
+<div id="adom"><div class="bubble"><b>أدوم (آدم ياسر)</b><p id="atext"></p><div class="brow"><button id="askip">✕</button><button id="anext" class="go"></button></div></div><div class="abox"><img id="adomimg" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'adfb',textContent:'أدوم'}))"></div></div>
+<footer><span data-i="by"></span></footer>
+<script src="content.js"></script><script src="app.js"></script><script src="interactions.js"></script></body></html>
